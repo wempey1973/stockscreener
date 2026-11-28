@@ -1,12 +1,3 @@
 symbol,companyName,sector,industry,marketCap,oneYearReturnPct,cik,capital_need_score,cash_runway_component,leverage_component,capex_component,sector_component,active_unused_shelf,profitability_override,score_note,first_seen_date
-ATER,Aterian Inc. Common Stock,Consumer Discretionary,Home Furnishings,261882422.0,54.76,0001757715,56.2,1.0,0.2,0.15,0.25,True,False,,2026-11-21
-CLMT,Calumet Inc. Common Stock,Energy,Integrated oil Companies,2737913035.0,63.7,0002013745,30.2,0.1,1.0,0.15,0.25,False,False,,2026-11-21
-CARL,Carlsmed Inc. Common Stock,Health Care,Medical/Dental Instruments,471898395.0,39.47,0001794546,29.2,0.1,0.2,0.15,0.25,True,False,,2026-11-21
-ICCC,ImmuCell Corporation Common Stock,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,101550502.0,133.33,0000811641,27.2,0.1,0.15,0.15,0.95,False,False,,2026-11-21
-ENR,Energizer Holdings Inc. Common Stock,Miscellaneous,Industrial Machinery/Components,1945127061.0,66.34,0001632790,25.0,0.1,1.0,0.15,0.25,False,True,,2026-11-21
-PRGO,Perrigo Company plc Ordinary Shares,Health Care,Biotechnology: Pharmaceutical Preparations,2227770046.0,35.01,0001585364,25.0,0.1,1.0,0.15,0.7,False,True,,2026-11-21
-FNKO,Funko Inc. Class A Common Stock,Consumer Discretionary,Recreational Games/Products/Toys,379853354.0,108.9,0001704711,24.2,0.1,0.7,0.15,0.25,False,False,,2026-11-21
-ZIP,ZipRecruiter Inc. Class A Common Stock,Technology,Computer Software: Programming Data Processing,480215954.0,36.02,0001617553,24.2,0.1,0.7,0.15,0.25,False,False,,2026-11-21
-GUER,Guerrilla RF Inc. Common Stock,Technology,Semiconductors,111490023.0,226.79,0001832487,15.2,0.1,0.15,0.15,0.35,False,False,,2026-11-21
-NHC,National HealthCare Corporation Common Stock,Health Care,Hospital/Nursing Management,2958203810.0,48.44,0001047335,13.2,0.1,0.15,0.15,0.25,False,True,,2026-11-21
-SKWD,Skyward Specialty Insurance Group Inc. Common Stock,Finance,Property-Casualty Insurers,2822030549.0,35.64,0001519449,13.2,0.1,0.15,0.15,0.25,False,False,,2026-11-21
+OPK,OPKO Health Inc. Common Stock,Health Care,Biotechnology: Pharmaceutical Preparations,1232560752.0,35.29,0000944809,45.2,0.6,0.7,0.15,0.55,False,False,,2026-11-28
+TLS,Telos Corporation Common Stock,Technology,EDP Services,583116460.0,48.62,0000320121,14.2,0.1,0.15,0.15,0.3,False,False,,2026-11-28
