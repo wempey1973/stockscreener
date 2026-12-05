@@ -1,3 +1,6 @@
 symbol,companyName,sector,industry,marketCap,oneYearReturnPct,cik,capital_need_score,cash_runway_component,leverage_component,capex_component,sector_component,active_unused_shelf,profitability_override,score_note,first_seen_date
-OPK,OPKO Health Inc. Common Stock,Health Care,Biotechnology: Pharmaceutical Preparations,1232560752.0,35.29,0000944809,45.2,0.6,0.7,0.15,0.55,False,False,,2026-11-28
-TLS,Telos Corporation Common Stock,Technology,EDP Services,583116460.0,48.62,0000320121,14.2,0.1,0.15,0.15,0.3,False,False,,2026-11-28
+ALTG,Alta Equipment Group Inc. Class A Common Stock,Industrials,Industrial Machinery/Components,241816783.0,50.71,0001759824,45.2,0.1,1.0,0.15,0.25,True,False,,2026-12-05
+AGXI,Ace Green Holdings Inc. Common Stock,Industrials,Environmental Services,453723804.0,135.03,0001882198,24.5,0.3,0.3,0.3,0.25,False,False,,2026-12-05
+ADV,Advantage Solutions Inc. Class A Common Stock,Consumer Discretionary,Business Services,394182271.0,36.28,0001776661,24.2,0.1,0.7,0.15,0.25,False,False,,2026-12-05
+WTI,W&T Offshore Inc. Common Stock,Energy,Oil & Gas Production,452294288.0,58.55,0001288403,23.0,0.1,0.15,0.4,0.55,False,True,,2026-12-05
+GNE,Genie Energy Ltd. Class B Common Stock Stock,Utilities,Power Generation,502833641.0,35.26,0001528356,13.2,0.1,0.15,0.15,0.25,False,True,,2026-12-05

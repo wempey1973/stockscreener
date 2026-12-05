@@ -1,10 +1,24 @@
 symbol,companyName,sector,industry,marketCap,oneYearReturnPct,cik,capital_need_score,cash_runway_component,leverage_component,capex_component,sector_component,active_unused_shelf,profitability_override,score_note,first_seen_date
-SRPT,Sarepta Therapeutics Inc. Common Stock (DE),Health Care,Biotechnology: Pharmaceutical Preparations,1604248286.0,-30.13,0000873303,44.2,0.1,1.0,0.15,0.95,False,False,,2026-11-28
-CAPR,Capricor Therapeutics Inc. Common Stock,Health Care,Biotechnology: Pharmaceutical Preparations,113377122.0,-64.86,0001133869,38.0,0.35,0.2,0.3,0.95,False,False,,2026-11-28
-SVRA,Savara Inc. Common Stock,Health Care,Biotechnology: Pharmaceutical Preparations,1012661915.0,-25.91,0001160308,38.0,0.35,0.2,0.3,0.95,False,False,,2026-11-28
-NERV,Minerva Neurosciences Inc Common Stock,Health Care,Biotechnology: Pharmaceutical Preparations,119604578.0,-41.63,0001598646,30.5,0.1,0.2,0.3,0.95,False,False,,2026-11-28
-ASMB,Assembly Biosciences Inc. Common Stock,Health Care,Biotechnology: Pharmaceutical Preparations,501692478.0,-33.87,0001426800,28.2,0.1,0.2,0.15,0.95,False,False,,2026-11-28
-FRVO,Fervo Energy Company Class A common stock,Utilities,Electric Utilities: Central,2823349544.0,-71.98,0001853868,27.0,0.1,0.2,1.0,0.25,False,False,,2026-11-28
-XRPC,Canary XRP ETF Shares of Beneficial Interest,,,223452200.0,-56.73,0002039505,24.5,0.3,0.3,0.3,0.25,False,False,,2026-11-28
-PRIM,Primoris Services Corporation Common Stock,Industrials,Water Sewer Pipeline Comm & Power Line Construction,2932152146.0,-54.01,0001361538,24.2,0.1,0.7,0.15,0.25,False,True,,2026-11-28
-SRI,Stoneridge Inc. Common Stock,Consumer Discretionary,Auto Parts:O.E.M.,122207011.0,-25.57,0001043337,24.2,0.1,0.7,0.15,0.25,False,False,,2026-11-28
+RDNW,RideNow Group Inc. Class B Common Stock,Technology,EDP Services,156145672.0,-31.07,0001596961,72.2,1.0,1.0,0.15,0.25,True,False,,2026-12-05
+MATW,Matthews International Corporation Class A Common Stock,Telecommunications,Metal Fabrications,558091533.0,-25.31,0000063296,52.8,0.85,1.0,0.15,0.25,False,False,,2026-12-05
+GPRO,GoPro Inc. Class A Common Stock,Consumer Discretionary,Industrial Machinery/Components,110722986.0,-69.4,0001500435,46.8,0.85,0.7,0.15,0.25,False,False,,2026-12-05
+HAPN,Happen Inc. Common Stock,Finance,Finance: Consumer Services,1661220612.0,-25.37,0001409970,44.0,1.0,0.15,0.4,0.25,False,False,,2026-12-05
+NEOV,NeoVolta Inc. Common Stock,Miscellaneous,Industrial Machinery/Components,134164228.0,-43.01,0001748137,44.0,0.6,0.3,1.0,0.25,False,False,,2026-12-05
+KDK,Kodiak AI Inc. Common Stock ,Technology,EDP Services,338778781.0,-75.91,0001853138,43.0,0.6,0.2,1.0,0.3,False,False,,2026-12-05
+LUCD,Lucid Diagnostics Inc. Common Stock,Health Care,Medical/Dental Instruments,118681071.0,-51.46,0001799011,40.8,0.85,0.2,0.15,0.45,False,False,,2026-12-05
+AVZO,Avenzo Therapeutics Inc. Common Stock,Health Care,Biotechnology: Pharmaceutical Preparations,625418280.0,-263.47,0001739410,38.5,0.3,0.3,0.3,0.95,False,False,,2026-12-05
+RMTX,Remix Therapeutics Inc. Common Stock,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),113372626.0,-33.04,0001787297,38.5,0.3,0.3,0.3,0.95,False,False,,2026-12-05
+TNDM,Tandem Diabetes Care Inc. Common Stock,Health Care,Medical/Dental Instruments,1130660305.0,-25.38,0001438133,32.0,0.1,0.7,0.4,0.45,False,False,,2026-12-05
+EAF,GrafTech International Ltd. Common Stock,Energy,Industrial Machinery/Components,203613871.0,-54.31,0000931148,31.8,0.35,0.7,0.15,0.25,False,False,,2026-12-05
+MLYS,Mineralys Therapeutics Inc. Common Stock,Health Care,Biotechnology: Pharmaceutical Preparations,1323928600.0,-61.71,0001933414,30.5,0.1,0.2,0.3,0.95,False,False,,2026-12-05
+TARA,Protara Therapeutics Inc.  Common Stock,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),205029269.0,-42.47,0001359931,30.5,0.1,0.2,0.3,0.95,False,False,,2026-12-05
+GT,The Goodyear Tire & Rubber Company Common Stock,Consumer Discretionary,Automotive Aftermarket,950243144.0,-59.32,0000042582,30.2,0.1,1.0,0.15,0.25,False,False,,2026-12-05
+RANI,Rani Therapeutics Holdings Inc. Class A Common Stock,Health Care,Biotechnology: Pharmaceutical Preparations,100035319.0,-59.56,0001856725,28.2,0.1,0.2,0.15,0.95,False,False,,2026-12-05
+CAL,Caleres Inc. Common Stock,Consumer Discretionary,Shoe Manufacturing,334008177.0,-29.93,0000014707,25.0,0.1,1.0,0.15,0.25,False,True,,2026-12-05
+ELRY,Elroy Air Inc. Common Stock,Industrials,Aerospace,569790920.0,-60.24,0002088805,24.5,0.3,0.3,0.3,0.25,False,False,,2026-12-05
+AEVA,Aeva Technologies Inc. Common Stock,Consumer Discretionary,Auto Parts:O.E.M.,858326245.0,-26.39,0001789029,23.5,0.1,0.2,0.7,0.3,False,False,,2026-12-05
+LZB,La-Z-Boy Incorporated Common Stock,Consumer Discretionary,Home Furnishings,1065026251.0,-27.69,0000057131,18.2,0.1,0.4,0.15,0.25,False,True,,2026-12-05
+AIRJ,AirJoule Technologies Corporation Class A Common Stock,Industrials,Industrial Machinery/Components,131070396.0,-43.21,0001855474,16.5,0.1,0.2,0.3,0.25,False,False,,2026-12-05
+ETD,Ethan Allen Interiors Inc. Common Stock,Consumer Discretionary,Home Furnishings,353617956.0,-26.44,0000896156,13.2,0.1,0.15,0.15,0.25,False,True,,2026-12-05
+LTRX,Lantronix Inc. Common Stock,Telecommunications,Computer Communications Equipment,199043446.0,-25.59,0001114925,13.2,0.1,0.15,0.15,0.25,False,False,,2026-12-05
+RVLV,Revolve Group Inc. Class A Common Stock,Consumer Discretionary,Catalog/Specialty Distribution,1379255532.0,-26.68,0001746618,13.2,0.1,0.15,0.15,0.25,False,False,,2026-12-05
